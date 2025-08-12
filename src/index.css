@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; background: transparent; }
+
+/* Components */
+@layer components {
+  .card {
+    @apply rounded-2xl bg-club-parchment/90 shadow-card border border-club-yellow/20;
+  }
+  .glass {
+    @apply bg-white/60 backdrop-blur border border-black/10 rounded-2xl;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition;
+  }
+  .btn-primary {
+    @apply btn bg-club-green text-white hover:bg-club-pine;
+  }
+  .btn-outline {
+    @apply btn border border-black/10 hover:bg-black/5;
+  }
+  .pill {
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs border border-black/10 bg-white/70;
+  }
+  .dot {
+    @apply inline-block size-2 rounded-full bg-club-yellow;
+  }
+}
+
+/* Utilities */
+@layer utilities{
+  .bg-topo {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' opacity='0.15' viewBox='0 0 400 400'><path d='M0 200c60-40 120-40 180 0s120 40 180 0' fill='none' stroke='%230A3A2A' stroke-width='1'/><path d='M0 240c60-40 120-40 180 0s120 40 180 0' fill='none' stroke='%230A3A2A' stroke-width='0.6'/><path d='M0 160c60-40 120-40 180 0s120 40 180 0' fill='none' stroke='%230A3A2A' stroke-width='0.6'/></svg>");
+    background-size: 600px 600px;
+  }
+}
+
+:root { --safe-bottom: env(safe-area-inset-bottom); }
+html, body, #root { height: 100%; }
